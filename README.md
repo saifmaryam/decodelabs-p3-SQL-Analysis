@@ -2,7 +2,7 @@
 
 > **Intern:** Data Analytics Track  
 > **Organization:** [DecodeLabs.tech](https://www.decodelabs.tech)  
-> **Batch:** 2026  
+> **Batch:** 17-May-2026 to 17-June-2026
 > **Dataset:** Cleaned E-Commerce Orders — 1,200 rows
 
 ---
@@ -10,17 +10,6 @@
 ## 🎯 Goal
 
 Use SQL queries to extract structured business insights from the dataset. Master the art of querying for truth — filtering, grouping, and aggregating raw data into actionable intelligence.
-
----
-
-## 📁 Repository Structure
-
-```
-decodelabs-p3-sql-analysis/
-│
-├── 📄 project3_sql_analysis.py     # Main SQL analysis script
-└── 📊 cleaned_dataset.xlsx         # Input dataset (from Project 1)
-```
 
 ---
 
@@ -123,22 +112,6 @@ Laptop         173        192126.56        1110.6
 | `HAVING` | Q14, Q15 |
 | `CASE WHEN` | Q16 |
 | `LIMIT` | Q1, Q6, Q8, Q9, Q18 |
-
----
-
-## ⚙️ How to Run
-
-```bash
-# Step 1 — Install required libraries
-pip install pandas openpyxl
-
-# Step 2 — Run the script
-python project3_sql_analysis.py
-```
-
-> ✅ No separate SQL software needed — SQLite is built into Python!
-
-**Output:** All 20 query results printed in the terminal.
 
 ---
 
